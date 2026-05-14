@@ -12,6 +12,12 @@ description = '''${mod_description}'''
 [[mixins]]
 config = "${mod_id}.mixins.json"
 
+[[mixins]]
+config = "${mod_id}.emi.json"
+
+[[mixins]]
+config = "${mod_id}.jei.json"
+
 [[dependencies."${mod_id}"]]
 modId = "neoforge"
 type = "required"
@@ -23,12 +29,6 @@ side = "BOTH"
 modId = "minecraft"
 type = "required"
 versionRange = "${minecraft_version_range}"
-ordering = "NONE"
-side = "BOTH"
-
-[[dependencies."${mod_id}"]]
-modId = "emi"
-type = "required"
 ordering = "NONE"
 side = "BOTH"
 
