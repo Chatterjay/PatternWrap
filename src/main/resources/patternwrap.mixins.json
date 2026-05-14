@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.chatterjay.patternwrap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "RecipeScreenMixin",
+    "EmiEncodePatternHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
