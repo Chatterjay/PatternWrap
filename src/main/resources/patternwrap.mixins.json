@@ -4,8 +4,8 @@
   "package": "org.chatterjay.patternwrap.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "RecipeScreenMixin",
-    "EmiEncodePatternHandlerMixin"
+    "EncodingHelperMixin",
+    "PatternEncodingTermScreenMixin"
   ],
   "injectors": {
     "defaultRequire": 1

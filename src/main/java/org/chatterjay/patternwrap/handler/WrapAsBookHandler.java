@@ -1,9 +1,10 @@
 package org.chatterjay.patternwrap.handler;
 
+import appeng.api.stacks.AEItemKey;
+import appeng.api.stacks.GenericStack;
 import appeng.core.network.serverbound.InventoryActionPacket;
 import appeng.helpers.InventoryAction;
 import appeng.menu.me.items.PatternEncodingTermMenu;
-import dev.emi.emi.api.stack.EmiStack;
 import net.minecraft.client.Minecraft;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
@@ -33,13 +34,15 @@ public final class WrapAsBookHandler {
         wrapRequested.set(false);
     }
 
-    public static void applyWrap(PatternEncodingTermMenu menu, EmiStack originalOutput, boolean doTransfer) {
-        if (!wrapRequested.getAndSet(false) || !doTransfer) return;
-        if (originalOutput == null || originalOutput.isEmpty()) return;
+    public static void applyWrap(PatternEncodingTermMenu menu, List<GenericStack> outputs) {
+        if (!wrapRequested.getAndSet(false)) return;
+        if (outputs == null || outputs.isEmpty()) return;
 
-        ItemStack original = originalOutput.getItemStack();
-        if (original == null || original.isEmpty()) return;
-        original = original.copyWithCount(1);
+        GenericStack output = outputs.getFirst();
+        if (output == null) return;
+        if (!(output.what() instanceof AEItemKey itemKey)) return;
+
+        ItemStack original = itemKey.toStack().copyWithCount(1);
 
         ItemStack book = createWrittenBook(original);
 
