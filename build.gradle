@@ -85,10 +85,10 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 dependencies {
     compileOnly "mezz.jei:jei-${mc_version}-neoforge-api:${jei_version}"
-    runtimeOnly "mezz.jei:jei-${mc_version}-neoforge:${jei_version}"
+    // runtimeOnly "mezz.jei:jei-${mc_version}-neoforge:${jei_version}"
 
-    // 测试JEI时注释掉EMI，测试EMI时取消注释
-    // runtimeOnly "dev.emi:emi-neoforge:${emi_version}"
+    // 测试EMI时取消注释，测试JEI时注释掉JEI的runtimeOnly
+    runtimeOnly "dev.emi:emi-neoforge:${emi_version}"
 
     compileOnly "org.appliedenergistics:appliedenergistics2:${ae2_version}"
     runtimeOnly "org.appliedenergistics:appliedenergistics2:${ae2_version}"

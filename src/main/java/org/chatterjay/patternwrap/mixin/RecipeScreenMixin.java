@@ -32,7 +32,7 @@ public class RecipeScreenMixin {
         if (!(old instanceof PatternEncodingTermScreen)) return;
 
         boolean active = WrapAsBookHandler.isActive();
-        int btnX = x + backgroundWidth - BTN_SIZE - 2;
+        int btnX = x + backgroundWidth  ;
         int btnY = y + 5;
         int s = BTN_SIZE;
 
@@ -55,7 +55,7 @@ public class RecipeScreenMixin {
         if (!(old instanceof PatternEncodingTermScreen)) return;
         if (button != 0) return;
 
-        int btnX = x + backgroundWidth - BTN_SIZE - 2;
+        int btnX = x + backgroundWidth ;
         int btnY = y + 5;
         int s = BTN_SIZE;
 
