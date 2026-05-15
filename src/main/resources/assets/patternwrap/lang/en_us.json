@@ -1,5 +1,7 @@
 {
   "patternwrap.tooltip.wrap_as_book.on": "Wrap mode: ON",
   "patternwrap.tooltip.wrap_as_book.off": "Wrap mode: OFF",
-  "patternwrap.suffix.pattern": " Pattern"
+  "patternwrap.suffix.pattern": " Pattern",
+  "patternwrap.button.wrap_on": "ON",
+  "patternwrap.button.wrap_off": "WB"
 }

@@ -1,5 +1,7 @@
 {
   "patternwrap.tooltip.wrap_as_book.on": "成书包裹: 开启",
   "patternwrap.tooltip.wrap_as_book.off": "成书包裹: 关闭",
-  "patternwrap.suffix.pattern": "样板"
+  "patternwrap.suffix.pattern": "样板",
+  "patternwrap.button.wrap_on": "书",
+  "patternwrap.button.wrap_off": "WB"
 }

@@ -4,9 +4,7 @@
   "package": "org.chatterjay.patternwrap.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "AEBaseScreenMixin",
-    "EncodingHelperMixin",
-    "PatternEncodingTermScreenMixin"
+    "EncodingHelperMixin"
   ],
   "injectors": {
     "defaultRequire": 1
